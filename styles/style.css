@@ -1,41 +1,42 @@
 html {
   font-size: 10px;
   font-family: 'Open Sans', sans-serif;
+  background-image: linear-gradient(to bottom, #7B6B94, #102A5C);
 }
 
 
 h1 {
   font-size: 60px;
   text-align: center;
+  color: #FFFF;
 }
 
 p, li {
   font-size: 16px;
   line-height: 2;
   letter-spacing: 1px;
+  color: #FFFF;
 }
 
 
-html {
-  background-color: #00539F;
-}
 
 body {
   width: 600px;
   margin: 0 auto;
-  background-color: #102A5C;
+  background-color: #8DBAED;
   padding: 0 20px 20px 20px;
-  border: 5px solid black;
+  border: 5px solid #394F99;
 }
 
 h1 {
   margin: 0;
   padding: 20px 0;
   color: #FFFF;
-  text-shadow: 3px 3px 1px black;
+  text-shadow: 3px 3px 1px #A6A4A3;
 }
 
 img {
-  display: block;
   margin: 0 auto;
+  align-items: center;
+
 }
